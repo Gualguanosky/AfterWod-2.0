@@ -173,13 +173,13 @@ const SalesView = () => {
                     </div>
 
                     {/* Cart & Checkout */}
-                    <div className={`afterwod-card flex-col h-full bg-sidebar-color ${activeTab !== 'cart' ? 'hidden lg:flex' : 'flex'}`}>
+                    <div className={`afterwod-card flex-col h-full bg-sidebar-color overflow-hidden ${activeTab !== 'cart' ? 'hidden lg:flex' : 'flex'}`}>
                         <div className="flex items-center gap-2 mb-4 md:mb-6 border-b border-border-color pb-4">
                             <ShoppingCart className="text-accent-color" size={24} />
                             <h3 className="text-lg md:text-xl font-header uppercase">Carrito de Venta</h3>
                         </div>
 
-                        <div className="flex-1 overflow-auto mb-6 space-y-3">
+                        <div className="flex-1 overflow-y-auto mb-6 space-y-3 min-h-0 pr-2 custom-scrollbar">
                             {cart.map((item, idx) => (
                                 <div key={item.cartId} className="afterwod-card bg-white/5 p-3 rounded border-border-color/50">
                                     <div className="flex justify-between items-start mb-2">
@@ -231,7 +231,7 @@ const SalesView = () => {
                             )}
                         </div>
 
-                        <div className="mt-auto space-y-4 pt-4 border-t border-border-color">
+                        <div className="mt-auto shrink-0 space-y-4 pt-4 border-t border-border-color">
                             {/* Payment Toggle */}
                             <div className="flex gap-1 p-1 bg-white/5 rounded-lg border border-border-color">
                                 <button
