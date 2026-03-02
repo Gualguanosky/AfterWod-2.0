@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-color: #0F0913;
+  /* Dark plum background */
+  --card-bg: rgba(31, 18, 41, 0.6);
+  /* Glassy dark purple */
+  --sidebar-color: #1A0D21;
+  --accent-color: #FF7EB3;
+  /* Girly Pink */
+  --accent-light: #FFB3D1;
+  --accent-hover: #FF4E8E;
+  --text-color: #FFFFFF;
+  --text-secondary: #B1A1B9;
+  --success-color: #00F5D4;
+  /* Vibrant teal */
+  --danger-color: #FF4D6D;
+  /* Soft Red */
+  --border-color: rgba(255, 126, 179, 0.15);
+  --corner-radius: 24px;
+  /* More rounded */
+  --border-width: 1px;
+
+  --font-header: 'Outfit', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  background-image:
+    radial-gradient(at 0% 0%, rgba(255, 126, 179, 0.05) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(123, 44, 191, 0.1) 0px, transparent 50%);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-header);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  background-color: transparent;
+  color: inherit;
+}
+
+/* Girly Glassmorphism Cards */
+.afterwod-card {
+  background-color: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--corner-radius);
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Girly Gradient Buttons */
+.afterwod-btn {
+  background: linear-gradient(135deg, var(--accent-color) 0%, #7B2CBF 100%);
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 15px rgba(255, 126, 179, 0.3);
+}
+
+.afterwod-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 126, 179, 0.5);
+  filter: brightness(1.1);
+}
+
+.afterwod-btn:active {
+  transform: translateY(0);
+}
+
+.afterwod-btn-secondary {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+}
+
+.afterwod-btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--accent-color);
+}
+
+.afterwod-input {
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 0.85rem;
+  width: 100%;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.afterwod-input:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 4px rgba(255, 126, 179, 0.1);
+  outline: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 126, 179, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}

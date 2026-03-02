@@ -1,0 +1,113 @@
+[debug] [2026-02-15T07:20:07.012Z] ----------------------------------------------------------------------
+[debug] [2026-02-15T07:20:07.018Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\gualg\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-02-15T07:20:07.018Z] CLI Version:   15.6.0
+[debug] [2026-02-15T07:20:07.019Z] Platform:      win32
+[debug] [2026-02-15T07:20:07.019Z] Node Version:  v24.13.0
+[debug] [2026-02-15T07:20:07.019Z] Time:          Sun Feb 15 2026 02:20:07 GMT-0500 (Colombia Standard Time)
+[debug] [2026-02-15T07:20:07.020Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\gualg\OneDrive\Documentos\afterwod\afterwod
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-02-15T07:23:06.097Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-15T07:23:06.098Z] > authorizing via signed-in user (afterwod.sales@gmail.com)
+[debug] [2026-02-15T07:23:06.100Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:06.100Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:06.102Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-02-15T07:23:06.681Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-02-15T07:23:06.681Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Dataconnect Setup
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2026-02-15T07:23:08.208Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.208Z] Checked if tokens are valid: true, expires at: 1771143592229
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2026-02-15T07:23:08.209Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.209Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.209Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-02-15T07:23:08.209Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com  x-goog-user-project=afterwod-96330
+[debug] [2026-02-15T07:23:08.211Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com [none]
+[debug] [2026-02-15T07:23:08.211Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com  x-goog-user-project=afterwod-96330
+[debug] [2026-02-15T07:23:08.931Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-02-15T07:23:08.931Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2026-02-15T07:23:08.932Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.932Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.933Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2026-02-15T07:23:08.933Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com:enable  x-goog-user-project=afterwod-96330
+[debug] [2026-02-15T07:23:08.936Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com 200
+[debug] [2026-02-15T07:23:08.936Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2026-02-15T07:23:08.936Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.936Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:08.937Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com:enable [none]
+[debug] [2026-02-15T07:23:08.937Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com:enable  x-goog-user-project=afterwod-96330
+[debug] [2026-02-15T07:23:09.969Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com:enable 200
+[debug] [2026-02-15T07:23:09.969Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/sqladmin.googleapis.com:enable [omitted]
+[debug] [2026-02-15T07:23:09.979Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2026-02-15T07:23:09.979Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2026-02-15T07:23:19.998Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:19.998Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:23:19.998Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/-/services [none]
+[debug] [2026-02-15T07:23:21.171Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/-/services 200
+[debug] [2026-02-15T07:23:21.171Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/-/services {}
+[info] i  : ensuring required API cloudaicompanion.googleapis.com is enabled... 
+[debug] [2026-02-15T07:24:38.470Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:24:38.470Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:24:38.470Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/cloudaicompanion.googleapis.com [none]
+[debug] [2026-02-15T07:24:38.470Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/cloudaicompanion.googleapis.com  x-goog-user-project=afterwod-96330
+[debug] [2026-02-15T07:24:39.245Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/cloudaicompanion.googleapis.com 200
+[debug] [2026-02-15T07:24:39.245Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/afterwod-96330/services/cloudaicompanion.googleapis.com [omitted]
+[info] +  : required API cloudaicompanion.googleapis.com is enabled 
+[debug] [2026-02-15T07:25:48.486Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:48.487Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:48.487Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/afterwod-96330/billingInfo [none]
+[debug] [2026-02-15T07:25:48.943Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/afterwod-96330/billingInfo 200
+[debug] [2026-02-15T07:25:48.943Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/afterwod-96330/billingInfo {"name":"projects/afterwod-96330/billingInfo","projectId":"afterwod-96330","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-15T07:25:48.944Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:48.944Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:48.944Z] >>> [apiv2][query] GET https://monitoring.googleapis.com/v3/projects/afterwod-96330/timeSeries/ filter=metric.type%3D%22serviceruntime.googleapis.com%2Fquota%2Fallocation%2Fusage%22+AND+metric.label.quota_metric+%3D+%22sqladmin.googleapis.com%2Ffdc_lifetime_free_trial_per_project%22&interval.endTime=2026-02-15T07%3A25%3A48.943Z&interval.startTime=2026-02-08T07%3A25%3A48.943Z
+[debug] [2026-02-15T07:25:50.352Z] <<< [apiv2][status] GET https://monitoring.googleapis.com/v3/projects/afterwod-96330/timeSeries/ 200
+[debug] [2026-02-15T07:25:50.352Z] <<< [apiv2][body] GET https://monitoring.googleapis.com/v3/projects/afterwod-96330/timeSeries/ {"unit":"1"}
+[info] +  dataconnect: Detected existing apps web-port (web) 
+[debug] [2026-02-15T07:25:50.382Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:50.382Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:50.382Z] >>> [apiv2][query] POST https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/services service_id=afterwod
+[debug] [2026-02-15T07:25:50.382Z] >>> [apiv2][body] POST https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/services {"name":"projects/afterwod-96330/locations/us-east4/services/afterwod"}
+[debug] [2026-02-15T07:25:52.667Z] <<< [apiv2][status] POST https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/services 200
+[debug] [2026-02-15T07:25:52.667Z] <<< [apiv2][body] POST https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/services {"name":"projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-02-15T07:25:53.548205244Z","target":"projects/afterwod-96330/locations/us-east4/services/afterwod","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-02-15T07:25:52.668Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:52.668Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:52.669Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 [none]
+[debug] [2026-02-15T07:25:52.813Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 200
+[debug] [2026-02-15T07:25:52.813Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 {"name":"projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-02-15T07:25:53.548205244Z","target":"projects/afterwod-96330/locations/us-east4/services/afterwod","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-02-15T07:25:53.317Z] [LRO Poller] Retrying task index 0
+[debug] [2026-02-15T07:25:53.317Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:53.318Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:53.318Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 [none]
+[debug] [2026-02-15T07:25:53.453Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 200
+[debug] [2026-02-15T07:25:53.453Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 {"name":"projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-02-15T07:25:53.548205244Z","target":"projects/afterwod-96330/locations/us-east4/services/afterwod","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-02-15T07:25:54.456Z] [LRO Poller] Retrying task index 0
+[debug] [2026-02-15T07:25:54.456Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:54.456Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:54.456Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 [none]
+[debug] [2026-02-15T07:25:54.565Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 200
+[debug] [2026-02-15T07:25:54.565Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2 {"name":"projects/afterwod-96330/locations/us-east4/operations/operation-1771140351986-64ad7bf870ccc-e31bf042-b1a490b2","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-02-15T07:25:53.548205244Z","endTime":"2026-02-15T07:25:54.856417067Z","target":"projects/afterwod-96330/locations/us-east4/services/afterwod","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":true,"response":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.Service","name":"projects/afterwod-96330/locations/us-east4/services/afterwod","createTime":"2026-02-15T07:25:53.544677274Z","updateTime":"2026-02-15T07:25:53.544677274Z","uid":"39bf87f6-5692-4645-b63b-9d55fb23f3bc","reconciling":false,"etag":"vfRhbgdoAr32d6ocUtkWOhlgypFvr-QKt3Nnpgy_9qI"}}
+[debug] [2026-02-15T07:25:54.569Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:54.569Z] Checked if tokens are valid: true, expires at: 1771143592229
+[debug] [2026-02-15T07:25:54.569Z] >>> [apiv2][query] POST https://cloudaicompanion.googleapis.com/v1beta/projects/afterwod-96330/locations/global/instances/default:completeTask [none]
+[debug] [2026-02-15T07:25:54.569Z] >>> [apiv2][body] POST https://cloudaicompanion.googleapis.com/v1beta/projects/afterwod-96330/locations/global/instances/default:completeTask {"input":{"messages":[{"content":"exit","author":"USER"}]},"experienceContext":{"experience":"/appeco/firebase/fdc-schema-generator"}}
